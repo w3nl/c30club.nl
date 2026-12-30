@@ -29,7 +29,7 @@
     "homepage": "https://github.com/w3nl/c30club.nl#readme",
     "devDependencies": {
         "@eslint/js": "^10.0.0",
-        "@trojs/lint": "^0.4.4",
+        "@trojs/lint": "^0.5.0",
         "eslint": "^10.0.0",
         "html-validate": "^11.5.5",
         "markdownlint-cli2": "^0.24.0",
